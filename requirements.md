@@ -62,6 +62,7 @@ The following versions have been tested and confirmed working:
 |NBTevo_T18501I|Toyota Supra|J29|2020|
 |NBTevo_T214241I|Toyota Supra|J29|2022|
 |NBTevo_T24081I|Toyota Supra|J29|2024|
+|NBTevo_V20153I|BMW i3s LCI|i01|2020|
 
 ### Confirmed Non Compatible Versions
 **If you have tested a version and confirmed that it is NOT working, please submit a PR on this file!**
